@@ -1,0 +1,1 @@
+There are a number of things you must do when getting started with customizing this template repo, the steps for which can be found here:
